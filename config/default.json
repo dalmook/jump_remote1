@@ -1,0 +1,26 @@
+{
+  "apiBase": "https://jump.dalbong2.synology.me",
+  "shopName": "점핑배틀",
+  "publicReservationToken": "",
+  "rooms": [
+    { "id": "C2", "name": "소형 C2", "description": "2~4명" },
+    { "id": "B1", "name": "대형 B1", "description": "4~8명" },
+    { "id": "C1", "name": "소형 C1", "description": "2~4명" },
+    { "id": "A1", "name": "중형 A1", "description": "2~6명" }
+  ],
+  "difficulties": [
+    { "id": "키즈", "name": "키즈", "stars": "☆", "description": "유아와 함께라면 키즈" },
+    { "id": "베이직", "name": "베이직", "stars": "★", "description": "처음이라면 베이직" },
+    { "id": "여름", "name": "여름", "stars": "★☆", "description": "여름 테마" },
+    { "id": "이지", "name": "이지", "stars": "★★", "description": "처음이어도 도전 가능" },
+    { "id": "우주", "name": "우주", "stars": "★★☆", "description": "이지보다 조금 더 도전" },
+    { "id": "노말", "name": "노멀", "stars": "★★★", "description": "기본보다 높은 난이도" },
+    { "id": "산타", "name": "산타", "stars": "★★★☆", "description": "크리스마스 테마 고난도" },
+    { "id": "하드", "name": "하드", "stars": "★★★★", "description": "숙련자 추천" },
+    { "id": "챌린저", "name": "챌린저", "stars": "★★★★☆", "description": "현존 최강 난이도" }
+  ],
+  "prices": {
+    "adult": 7000,
+    "youth": 5000
+  }
+}

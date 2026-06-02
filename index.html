@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>점핑배틀 예약 주문</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <div class="brand">
+        <div class="logo">JB</div>
+        <div>
+          <h1 id="shopName">점핑배틀</h1>
+          <p>예약 주문 접수</p>
+        </div>
+      </div>
+      <div id="apiNotice" class="api-notice" role="status"></div>
+
+      <form id="reservationForm" class="form" novalidate>
+        <div class="grid two">
+          <label>
+            날짜
+            <input id="date" name="date" type="date" required />
+          </label>
+          <label>
+            예약 시간
+            <select id="time" name="time" required></select>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>방 선택</legend>
+          <div id="roomOptions" class="segmented" role="radiogroup" aria-label="방 선택"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>난이도 선택</legend>
+          <div id="difficultyOptions" class="difficulty-list" role="radiogroup" aria-label="난이도 선택"></div>
+        </fieldset>
+
+        <div class="grid two">
+          <label>
+            성인
+            <input id="adultCount" name="adultCount" type="number" inputmode="numeric" min="0" value="1" required />
+          </label>
+          <label>
+            청소년
+            <input id="youthCount" name="youthCount" type="number" inputmode="numeric" min="0" value="0" required />
+          </label>
+        </div>
+
+        <label>
+          팀명
+          <div class="inline-field">
+            <input id="teamName" name="teamName" autocomplete="off" maxlength="24" required />
+            <button id="suggestName" type="button">추천</button>
+          </div>
+        </label>
+
+        <div class="grid two">
+          <label>
+            전화번호
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" />
+          </label>
+          <label>
+            차량번호
+            <input id="vehicle" name="vehicle" inputmode="numeric" maxlength="4" placeholder="뒤 4자리" />
+          </label>
+        </div>
+
+        <label class="agree">
+          <input id="agree23" type="checkbox" required />
+          2층/3층 이용 안내와 현장 안전수칙을 확인했습니다.
+        </label>
+
+        <div class="summary" aria-live="polite">
+          <strong id="priceText">0원</strong>
+          <span id="summaryText">예약 정보를 입력해 주세요.</span>
+        </div>
+
+        <div id="result" class="result" hidden></div>
+
+        <button id="submitBtn" class="primary" type="submit">
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="submitLabel">예약 접수하기</span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
